@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SRE Office — E-commerce Growth &amp; Creative Consultation.">
+  <title>SRE Office</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <table aria-label="Company information">
+      <tbody>
+        <tr><th scope="row">Url</th><td><a id="url" href="https://sre-office.com/">https://sre-office.com/</a></td></tr>
+        <tr><th scope="row">Company</th><td id="company">SRE Office</td></tr>
+        <tr><th scope="row">Company type</th><td id="company-type">Boutique Creative &amp; E-Commerce Consultancy</td></tr>
+        <tr><th scope="row">Address</th><td id="address">69-73 Ridley Road<br>Hackney, London<br>E8 2NP<br>United Kingdom</td></tr>
+        <tr><th scope="row">Instagram</th><td><a id="instagram" href="https://www.instagram.com/sreoffice/">https://www.instagram.com/sreoffice/</a></td></tr>
+        <tr><th scope="row">Email</th><td><a id="email" href="mailto:info@sre-office.com">info@sre-office.com</a></td></tr>
+        <tr><th scope="row">Last updated</th><td id="last-updated">2026/11/25 12:00 PM EST</td></tr>
+        <tr><th scope="row">Copyright</th><td id="copyright">© 2026 SRE Office Ltd.</td></tr>
+      </tbody>
+    </table>
+    <div class="ad">Ad space</div>
+    <div class="clocks" aria-label="World clocks">
+      <span>Toronto <time data-timezone="America/New_York">--:--:--</time></span>
+      <span>London <time data-timezone="Europe/London">--:--:--</time></span>
+      <span>Paris <time data-timezone="Europe/Paris">--:--:--</time></span>
+      <span>New York City <time data-timezone="America/New_York">--:--:--</time></span>
+      <span>Beijing <time data-timezone="Asia/Shanghai">--:--:--</time></span>
+    </div>
+  </main>
+  <div class="newsletter" aria-labelledby="newsletter-title">
+    <div class="newsletter-wrapper">
+      <h1 id="newsletter-title">Sign up for updates</h1>
+      <form id="newsletter-form" method="post">
+        <div class="form-row">
+          <input id="newsletter-email" type="email" name="EMAIL" aria-label="Email address" placeholder="example@demain.com" autocomplete="email" required disabled>
+          <button id="subscribe" type="submit" disabled>subscribe</button>
+        </div>
+        <p>
+          By sharing your email and subscribing, you agree to receive email communications from SRE Office Ltd. You may unsubscribe at any time.
+        </p>
+      
+      </form>
+      <a id="newsletter-link" hidden>subscribe</a>
+    </div>
+  </div>
+</body>
+</html>

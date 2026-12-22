@@ -1,0 +1,26 @@
+content:
+  - name: website
+    label: Website
+    type: file
+    path: content.json
+    fields:
+      - { name: url, label: Website URL, type: string }
+      - { name: company, label: Company, type: string }
+      - { name: company_type, label: Company type, type: string }
+      - { name: address, label: Address, type: text }
+      - { name: instagram, label: Instagram URL, type: string }
+      - { name: email, label: Email, type: string }
+      - { name: last_updated, label: Last updated, type: string }
+      - { name: copyright, label: Copyright, type: string }
+      - { name: newsletter_title, label: Newsletter heading, type: string }
+      - { name: newsletter_consent, label: Newsletter consent text, type: text }
+      - { name: newsletter_url, label: Hosted signup URL, type: string }
+      - { name: newsletter_form_action, label: Form POST action (optional), type: string }
+      - { name: newsletter_email_field, label: Email field name, type: string }
+      - name: newsletter_hidden_fields
+        label: Public hidden form fields
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Name, type: string }
+          - { name: value, label: Value, type: string }
